@@ -1,0 +1,217 @@
+Container for the toggle switch */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Toggle bar base styles */
+.bar {
+  width: 60px;
+  height: 30px;
+  border-radius: 15px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+/* OFF state - default */
+.bar.off {
+  background-color: #ccc;
+}
+
+/* ON state */
+.bar.on {
+  background-color: #4CAF50;
+}
+
+/* Circle/thumb styles */
+.circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Circle position for OFF state */
+.bar.off .circle {
+  transform: translateX(0px);
+}
+
+/* Circle position for ON state */
+.bar.on .circle {
+  transform: translateX(32px);
+}
+
+/* Optional: Add hover effects */
+.bar:hover {
+  opacity: 0.8;
+}
+
+/* Alternative color scheme (you can choose one) */
+/*
+.bar.off {
+  background-color: #f44336;
+}
+
+.bar.on {
+  background-color: #2196F3;
+}
+
+
+
+
+
+
+
+
+
+
+/* Container for the toggle switch */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  min-height: 200px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title styling */
+.title {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Status text styling */
+.status {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+}
+
+/* Toggle bar base styles */
+.bar {
+  width: 60px;
+  height: 30px;
+  border-radius: 15px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  border: 2px solid transparent;
+}
+
+/* OFF state - default */
+.bar.off {
+  background-color: #ccc;
+}
+
+/* ON state */
+.bar.on {
+  background-color: #4CAF50;
+}
+
+/* Circle/thumb styles */
+.circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Circle position for OFF state */
+.bar.off .circle {
+  transform: translateX(0px);
+}
+
+/* Circle position for ON state */
+.bar.on .circle {
+  transform: translateX(32px);
+}
+
+/* Hover effects */
+.bar:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+/* Active/click effect */
+.bar:active {
+  transform: scale(0.95);
+  transition: all 0.1s ease;
+}
+
+/* Focus effect for accessibility */
+.bar:focus {
+  outline: none;
+  border: 2px solid #007bff;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+  
+  .title {
+    font-size: 20px;
+  }
+  
+  .bar {
+    width: 50px;
+    height: 25px;
+    border-radius: 12.5px;
+  }
+  
+  .circle {
+    width: 21px;
+    height: 21px;
+    top: 2px;
+    left: 2px;
+  }
+  
+  .bar.on .circle {
+    transform: translateX(25px);
+  }
+}
+
+/* Alternative color schemes - uncomment to use */
+/*
+.bar.off {
+  background-color: #f44336;
+}
+
+.bar.on {
+  background-color: #2196F3;
+}
+*/
+
+/*
+.bar.off {
+  background-color: #ff9800;
+}
+
+.bar.on {
+  background-color: #9c27b0;
+}
+*/
